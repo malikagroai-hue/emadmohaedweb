@@ -1,0 +1,85 @@
+/* ============================================================
+   css/style.css — تنسيقات مخصصة لنظام إدارة النتائج
+   (نسخة الألوان الجديدة: بنفسجي / فيروزي / وردي)
+   ============================================================ */
+
+/* تغيير اللون الأساسي لكل عناصر Bootstrap (الأزرار، الشارات، رؤوس البطاقات) */
+:root {
+  --bs-primary: #7c3aed;
+  --bs-primary-rgb: 124, 58, 237;
+}
+
+body {
+  font-family: "Cairo", "Segoe UI", Tahoma, Arial, sans-serif;
+  background: linear-gradient(160deg, #f5f3ff 0%, #fdf2f8 55%, #f0fdfa 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main { flex: 1; }
+
+/* ---- رأس الصفحة ---- */
+.app-header {
+  background: linear-gradient(135deg, #4c1d95 0%, #7c3aed 55%, #14b8a6 100%);
+  box-shadow: 0 4px 18px rgba(76, 29, 149, .28);
+}
+.institute-line {
+  font-size: .95rem;
+  font-weight: 700;
+  letter-spacing: .3px;
+}
+
+/* ---- البطاقات ---- */
+.card {
+  border: 0;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.card-header { border-bottom: 1px solid rgba(0, 0, 0, .06); }
+
+/* ---- حقول الإدخال ---- */
+.form-control:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 .2rem rgba(124, 58, 237, .18);
+}
+
+/* ---- بطاقة الطالب داخل قائمة العرض ---- */
+.student-card {
+  background: #faf5ff;
+  border: 1px solid #e9d5ff;
+  border-radius: 10px;
+  padding: .65rem .9rem;
+  margin-bottom: .6rem;
+}
+.student-card:last-child { margin-bottom: 0; }
+
+/* ---- بطاقة التقرير النهائي للجنة الرأفة ---- */
+.report-card {
+  background: #fff1f2;
+  border: 1px solid #fda4af;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+/* ---- صندوق رسائل الخطأ (يحتفظ بالأحمر الدلالي للتنبيه) ---- */
+#errorBox {
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+/* ---- الأزرار ---- */
+.btn { border-radius: 10px; }
+.btn-primary {
+  --bs-btn-bg: #7c3aed;
+  --bs-btn-border-color: #7c3aed;
+  --bs-btn-hover-bg: #6d28d9;
+  --bs-btn-hover-border-color: #6d28d9;
+  --bs-btn-active-bg: #5b21b6;
+  --bs-btn-active-border-color: #5b21b6;
+  --bs-btn-disabled-bg: #7c3aed;
+  --bs-btn-disabled-border-color: #7c3aed;
+}
+
+/* ---- الجداول ---- */
+.table > :not(caption) > * > * { padding: .5rem .75rem; }
